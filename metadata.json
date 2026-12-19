@@ -1,0 +1,6 @@
+{
+  "name": "Zoya AI",
+  "description": "Friendly Indian female AI voice assistant in Hindi and Hinglish for Rehan Boss with wake-word detection, Gemini 3.5 Flash-Lite, and real Android app & music control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

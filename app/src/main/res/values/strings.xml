@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Zoya AI</string>
+    <string name="zoya_subtitle">Aapki AI Dost • Rehan Boss</string>
+    <string name="nav_assistant">Zoya</string>
+    <string name="nav_chat">Chat</string>
+    <string name="nav_settings">Settings</string>
+    <string name="mic_listen_desc">Tap to speak to Zoya</string>
+    <string name="mic_stop_desc">Stop listening</string>
+    <string name="wake_word_label">Wake Word</string>
+    <string name="wake_word_phrases">\"Hello Zoya\", \"Hey Zoya\", \"Zoya Zoya\"</string>
+    <string name="wake_service_channel_name">Zoya Wake Word Listener</string>
+    <string name="wake_service_channel_desc">Keeps Zoya ready to respond when you say Hello Zoya</string>
+    <string name="wake_service_notification_title">Zoya Sun Rahi Hai ✨</string>
+    <string name="wake_service_notification_text">Say \"Hello Zoya\", \"Hey Zoya\", or \"Zoya Zoya\" anytime</string>
+    <string name="wake_service_paused_title">Zoya Listening Paused</string>
+    <string name="wake_service_paused_text">Microphone paused for privacy. Tap Resume to listen again.</string>
+    <string name="wake_service_pause_action">Pause</string>
+    <string name="wake_service_resume_action">Resume</string>
+    <string name="wake_service_stop_action">Stop</string>
+    <string name="settings_title">Zoya Brain &amp; Voice</string>
+    <string name="api_key_section_title">Gemini 3.5 Flash-Lite API Key</string>
+    <string name="api_key_hint">AIzaSy...</string>
+    <string name="api_key_save">Save Key Securely</string>
+    <string name="api_key_clear">Remove Key</string>
+    <string name="api_key_saved_badge">Encrypted with Android Keystore</string>
+    <string name="api_key_missing_banner">Rehan Boss, Gemini 3.5 Flash-Lite chalane ke liye Settings mein apni API key add karein.</string>
+    <string name="chat_input_hint">Zoya se kuch bhi kahein, Rehan Boss...</string>
+    <string name="send_message_desc">Send message</string>
+    <string name="voice_section_title">Indian Female Voice Lock</string>
+    <string name="open_tts_settings">System Voice Settings</string>
+    <string name="permission_mic_title">Microphone Permission Needed</string>
+    <string name="permission_mic_body">Zoya ko aapki aawaz sunne ke liye microphone access chahiye, Rehan Boss.</string>
+    <string name="permission_grant">Allow Microphone</string>
+</resources>
